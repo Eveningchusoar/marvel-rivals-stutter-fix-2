@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eveningchusoar.github.io/marvel-rivals-stutter-fix-2/sitemap.xml
